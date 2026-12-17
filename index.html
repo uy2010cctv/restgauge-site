@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestGauge: HRV &amp; Snore Lab — Recovery, Sleep &amp; Snore Coach</title>
+  <style>
+    :root { --bg: #F4F3EE; --card: #FBFAF6; --ink: #161B22; --mint: #1FA87A; --coral: #E04F3E; --border: #D7D4CA; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 48px 24px 80px; }
+    .masthead { display: flex; align-items: center; gap: 18px; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--border); padding: 24px 0; margin-bottom: 32px; flex-wrap: wrap; }
+    .masthead img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,0.18); }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); margin-bottom: 6px; }
+    h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.08; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; opacity: 0.8; max-width: 740px; margin: 16px 0 36px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 40px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
+    .idx { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--mint); display: block; margin-bottom: 8px; }
+    .card h3 { font-size: 17px; margin-bottom: 6px; }
+    .card p { font-size: 14px; opacity: 0.8; }
+    .pricing { background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 26px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
+    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 28px; font-weight: 800; color: var(--mint); }
+    .price span { font-size: 11px; color: var(--ink); opacity: 0.72; display: block; letter-spacing: 0.08em; }
+    .disclaimer { font-size: 12px; opacity: 0.68; margin-bottom: 32px; padding: 12px 16px; border-left: 3px solid var(--coral); background: var(--card); }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <img src="assets/icon.png" alt="RestGauge App Icon" />
+      <div>
+        <div class="eyebrow">100% On-Device · Zero Cloud Accounts · iPhone &amp; iPad</div>
+        <h1>RestGauge: HRV &amp; Snore Lab</h1>
+      </div>
+    </header>
+    <p class="lead">A Swiss-instrument morning HRV Readiness Altimeter and bedside acoustic Snore Lab — running entirely on your iPhone without cloud tracking or $239/year wearable subscriptions.</p>
+    <section class="grid">
+      <div class="card"><span class="idx">01</span><h3>30-Day HRV Readiness Altimeter</h3><p>Scores HRV SDNN, Resting HR, Sleep duration &amp; efficiency, and overnight snore load against your rolling personal baseline corridor with burnout alerts.</p></div>
+      <div class="card"><span class="idx">02</span><h3>Optical Camera PPG Check</h3><p>No Apple Watch? Measure morning pulse and RMSSD HRV in 24 seconds using the rear camera and flash — frames never leave RAM.</p></div>
+      <div class="card"><span class="idx">03</span><h3>Bedside vDSP Snore Lab</h3><p>Real-time 80–500 Hz FFT spectral analysis scores Quiet, Light, Loud, and Epic epochs locally and saves compressed .m4a highlight clips.</p></div>
+      <div class="card"><span class="idx">04</span><h3>On-Device AI Coach &amp; Doctor PDF</h3><p>Morning recovery briefings via Apple Intelligence (plus offline physiological engine fallback), A4 Doctor Visit PDFs, CSV logs, and JSON backups.</p></div>
+    </section>
+    <section class="pricing">
+      <div>
+        <div class="eyebrow">Free Core Tier + Flexible Pro Plans</div>
+        <h2 style="margin-bottom: 6px;">RestGauge Pro</h2>
+        <p style="font-size: 14px; opacity: 0.8; max-width: 560px;">Unlock 30 &amp; 90-day HRV baselines, full snore history &amp; clip playback, lifestyle factor correlations, on-device AI coach briefings, and Doctor PDF / CSV exports.</p>
+      </div>
+      <div class="price">$39.99/yr<span>7-DAY FREE TRIAL · OR $99.99 LIFETIME</span></div>
+    </section>
+    <div class="disclaimer"><strong>Wellness Notice:</strong> For wellness and informational purposes only. RestGauge is not a medical device and does not diagnose, treat, cure, or prevent sleep apnea or any medical condition.</div>
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Use</a>
+      <span style="opacity: 0.6;">© 2026 RestGauge · Kris Fang</span>
+    </footer>
+  </div>
+</body>
+</html>
