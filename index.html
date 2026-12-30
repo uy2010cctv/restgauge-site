@@ -4,6 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RestGauge: HRV &amp; Snore Lab — Recovery, Sleep &amp; Snore Coach</title>
+  <meta name="description" content="Swiss-instrument morning HRV Readiness Altimeter, 24-second optical camera PPG pulse check, bedside vDSP Snore Lab, and Doctor Visit A4 PDFs — 100% on-device with zero cloud accounts." />
+  <meta name="apple-itunes-app" content="app-id=6848490494" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://uy2010cctv.github.io/restgauge-site/" />
+  <meta property="og:title" content="RestGauge: HRV &amp; Snore Lab — Recovery, Sleep &amp; Snore Coach" />
+  <meta property="og:description" content="Swiss-instrument morning HRV Readiness Altimeter, 24-second optical camera PPG pulse check, bedside vDSP Snore Lab, and Doctor Visit A4 PDFs — 100% on-device with zero cloud accounts." />
+  <meta property="og:image" content="https://uy2010cctv.github.io/restgauge-site/assets/icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="RestGauge: HRV &amp; Snore Lab — Recovery, Sleep &amp; Snore Coach" />
+  <meta name="twitter:description" content="Swiss-instrument morning HRV Readiness Altimeter, 24-second optical camera PPG pulse check, bedside vDSP Snore Lab, and Doctor Visit A4 PDFs — 100% on-device with zero cloud accounts." />
+  <meta name="twitter:image" content="https://uy2010cctv.github.io/restgauge-site/assets/icon.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
   <style>
     :root { --bg: #F4F3EE; --card: #FBFAF6; --ink: #161B22; --mint: #1FA87A; --coral: #E04F3E; --border: #D7D4CA; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -13,17 +25,38 @@
     .masthead img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,0.18); }
     .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); margin-bottom: 6px; }
     h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.08; letter-spacing: -0.02em; }
-    .lead { font-size: 18px; opacity: 0.8; max-width: 740px; margin: 16px 0 36px; }
+    .lead { font-size: 18px; opacity: 0.82; max-width: 760px; margin: 16px 0 24px; }
+    .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
+    .btn-store { display: inline-flex; align-items: center; gap: 11px; background: var(--ink); color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 11px; border: 1.5px solid var(--ink); box-shadow: 0 10px 22px rgba(0,0,0,0.14); transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+    .btn-store:hover { transform: translateY(-1px); background: var(--mint); border-color: var(--mint); color: #FFFFFF; }
+    .btn-store svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
+    .btn-sub { display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.85; line-height: 1.1; }
+    .btn-main { display: block; font-size: 16px; font-weight: 700; line-height: 1.2; }
+    .hero-note { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 14px; color: var(--ink); }
+    .hero-note strong { color: var(--mint); }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 40px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
     .idx { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--mint); display: block; margin-bottom: 8px; }
     .card h3 { font-size: 17px; margin-bottom: 6px; }
     .card p { font-size: 14px; opacity: 0.8; }
     .pricing { background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 26px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
-    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 28px; font-weight: 800; color: var(--mint); }
+    .pricing-cta { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 28px; font-weight: 800; color: var(--mint); text-align: left; }
     .price span { font-size: 11px; color: var(--ink); opacity: 0.72; display: block; letter-spacing: 0.08em; }
-    .disclaimer { font-size: 12px; opacity: 0.68; margin-bottom: 32px; padding: 12px 16px; border-left: 3px solid var(--coral); background: var(--card); }
-    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; }
+    .disclaimer { font-size: 12.5px; opacity: 0.82; margin-bottom: 32px; padding: 13px 16px; border-left: 3px solid var(--coral); background: var(--card); border-radius: 4px; }
+    .matrix { border-top: 1px solid var(--border); padding-top: 32px; margin-bottom: 40px; }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 6px; }
+    .sec-head h2 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-size: clamp(22px, 3vw, 28px); line-height: 1.15; color: var(--ink); }
+    .matrix-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; margin-top: 16px; }
+    .matrix-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 16px rgba(0,0,0,0.04); }
+    .matrix-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; }
+    .matrix-head strong { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-size: 15px; color: var(--ink); }
+    .matrix-price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; color: var(--mint); font-weight: 700; white-space: nowrap; }
+    .matrix-card p { font-size: 13px; opacity: 0.8; flex: 1; }
+    .matrix-links { display: flex; gap: 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; padding-top: 4px; }
+    .matrix-links a { color: var(--ink); text-decoration: none; }
+    .matrix-links a:hover { color: var(--mint); text-decoration: underline; }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; align-items: center; }
     footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
     footer a:hover { text-decoration: underline; }
   </style>
@@ -38,11 +71,15 @@
       </div>
     </header>
     <p class="lead">A Swiss-instrument morning HRV Readiness Altimeter and bedside acoustic Snore Lab — running entirely on your iPhone without cloud tracking or $239/year wearable subscriptions.</p>
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.apple.com/app/id6848490494" target="_blank" rel="noopener noreferrer" aria-label="Download RestGauge on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.54 2.83-1.34z"/></svg><span><span class="btn-sub">Download on the</span><span class="btn-main">App Store</span></span></a>
+      <div class="hero-note">Free Core Tier · <strong>$39.99/yr</strong> (7-day trial) or <strong>$99.99 Lifetime</strong></div>
+    </div>
     <section class="grid">
-      <div class="card"><span class="idx">01</span><h3>30-Day HRV Readiness Altimeter</h3><p>Scores HRV SDNN, Resting HR, Sleep duration &amp; efficiency, and overnight snore load against your rolling personal baseline corridor with burnout alerts.</p></div>
-      <div class="card"><span class="idx">02</span><h3>Optical Camera PPG Check</h3><p>No Apple Watch? Measure morning pulse and RMSSD HRV in 24 seconds using the rear camera and flash — frames never leave RAM.</p></div>
-      <div class="card"><span class="idx">03</span><h3>Bedside vDSP Snore Lab</h3><p>Real-time 80–500 Hz FFT spectral analysis scores Quiet, Light, Loud, and Epic epochs locally and saves compressed .m4a highlight clips.</p></div>
-      <div class="card"><span class="idx">04</span><h3>On-Device AI Coach &amp; Doctor PDF</h3><p>Morning recovery briefings via Apple Intelligence (plus offline physiological engine fallback), A4 Doctor Visit PDFs, CSV logs, and JSON backups.</p></div>
+      <div class="card"><span class="idx">01 · READINESS</span><h3>30-Day HRV Readiness Altimeter</h3><p>Scores HRV SDNN, Resting HR, Sleep duration &amp; efficiency, and overnight snore load against your rolling personal baseline corridor with burnout alerts.</p></div>
+      <div class="card"><span class="idx">02 · CAMERA PPG</span><h3>Optical Camera PPG Check</h3><p>No Apple Watch? Measure morning pulse and RMSSD HRV in 24 seconds using the rear camera and flash — frames never leave RAM.</p></div>
+      <div class="card"><span class="idx">03 · ACOUSTICS</span><h3>Bedside vDSP Snore Lab</h3><p>Real-time 80–500 Hz FFT spectral analysis scores Quiet, Light, Loud, and Epic epochs locally and saves compressed .m4a highlight clips.</p></div>
+      <div class="card"><span class="idx">04 · BRIEFINGS</span><h3>On-Device AI Coach &amp; Doctor PDF</h3><p>Morning recovery briefings via Apple Intelligence (plus offline physiological engine fallback), A4 Doctor Visit PDFs, CSV logs, and JSON backups.</p></div>
     </section>
     <section class="pricing">
       <div>
@@ -50,14 +87,40 @@
         <h2 style="margin-bottom: 6px;">RestGauge Pro</h2>
         <p style="font-size: 14px; opacity: 0.8; max-width: 560px;">Unlock 30 &amp; 90-day HRV baselines, full snore history &amp; clip playback, lifestyle factor correlations, on-device AI coach briefings, and Doctor PDF / CSV exports.</p>
       </div>
-      <div class="price">$39.99/yr<span>7-DAY FREE TRIAL · OR $99.99 LIFETIME</span></div>
+      <div class="pricing-cta">
+        <div class="price">$39.99/yr<span>7-DAY FREE TRIAL · OR $99.99 LIFETIME</span></div>
+        <a class="btn-store" href="https://apps.apple.com/app/id6848490494" target="_blank" rel="noopener noreferrer" aria-label="Get RestGauge on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.54 2.83-1.34z"/></svg><span><span class="btn-sub">Download on the</span><span class="btn-main">App Store</span></span></a>
+      </div>
     </section>
     <div class="disclaimer"><strong>Wellness Notice:</strong> For wellness and informational purposes only. RestGauge is not a medical device and does not diagnose, treat, cure, or prevent sleep apnea or any medical condition.</div>
+    <section class="matrix" aria-label="More Offline Tools">
+      <div class="eyebrow">Independent Offline Suite · Zero Accounts · iPhone &amp; iPad</div>
+      <div class="sec-head">
+        <h2>More Offline Tools</h2>
+      </div>
+      <div class="matrix-grid">
+        <div class="matrix-card"><div class="matrix-head"><strong>BeaconDial</strong><span class="matrix-price">$29.99/yr · $69.99 Life</span></div><p>BLE Proximity Radar &amp; Wi-Fi Inspector</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6848492169" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/beacondial-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>DeedVault</strong><span class="matrix-price">$24.99/yr · $59.99 Life</span></div><p>Offline ID Vault, MRZ OCR &amp; Watermarks</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6848491691" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/deedvault-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>PanelReel</strong><span class="matrix-price">$39.99/yr · $89.99 Life</span></div><p>Storyboard Studio &amp; 1080p Animatics</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6848491669" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/panelreel-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>FolioDrill</strong><span class="matrix-price">$29.99/yr · $79.99 Life</span></div><p>FSRS Study Cards &amp; Image Occlusion</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6848491667" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/foliodrill-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>QuoteCraft</strong><span class="matrix-price">$7.99 Lifetime</span></div><p>Estimate, Invoice &amp; Jobsite PDFs</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845496732" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/quotecraft-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>ShootSign</strong><span class="matrix-price">$7.99 Lifetime</span></div><p>Photo Contracts &amp; On-Site Signing</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845496891" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/shootsign-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>QuickPhrase</strong><span class="matrix-price">$4.99 Lifetime</span></div><p>1-Tap Canned Replies Custom Keyboard</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497230" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/quickphrase-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>CardVault</strong><span class="matrix-price">$5.99 Lifetime</span></div><p>Offline Dual-Sided Business Card OCR</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497278" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/cardvault-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>StampInk</strong><span class="matrix-price">$5.99 Lifetime</span></div><p>Local PDF Signer, Seals &amp; Redaction</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497105" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/stampink-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>CreatorDesk</strong><span class="matrix-price">$5.99 Lifetime</span></div><p>Brand Deals, CPM Pricing &amp; Rate Cards</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497716" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/creatordesk-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>MoveInCheck</strong><span class="matrix-price">$6.99 Lifetime</span></div><p>Rental Handover &amp; Deposit Settlement PDFs</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845498120" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/moveincheck-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>LoomPaper</strong><span class="matrix-price">$9.99 Lifetime</span></div><p>Knitting &amp; Crochet PDF Companion</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6842021429" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/loompaper-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>HushPuff</strong><span class="matrix-price">$3.99 Lifetime</span></div><p>Baby Brown Noise &amp; Shush Mixer</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6841325516" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/hushpuff-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>Nomu</strong><span class="matrix-price">$4.99 Lifetime</span></div><p>3D Plush Mood Monster &amp; Breathing</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6840250559" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/nomu-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+      </div>
+    </section>
     <footer>
+      <a href="https://apps.apple.com/app/id6848490494" target="_blank" rel="noopener noreferrer">App Store</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="support.html">Support</a>
       <a href="terms.html">Terms of Use</a>
-      <span style="opacity: 0.6;">© 2026 RestGauge · Kris Fang</span>
+      <span style="opacity: 0.65;">© 2026 RestGauge · Kris Fang</span>
     </footer>
   </div>
 </body>
